@@ -1,0 +1,15 @@
+langgraph>=1.2.0
+langchain-core>=1.4.0
+langchain-openai>=1.3.0
+pydantic>=2.0
+streamlit>=1.35.0
+python-dotenv>=1.0.0
+
+# Optional: second-opinion re-ranking with Claude (src/second_opinion.py).
+# Only used if ANTHROPIC_API_KEY is set; the app runs fine without it.
+langchain-anthropic>=1.4.0
+
+# Optional: real calendar availability via MCP (src/calendar_mcp.py).
+# Only used if MCP_CALENDAR_SERVER_COMMAND or MCP_CALENDAR_SERVER_URL is
+# set; the app falls back to a deterministic mock calendar without it.
+mcp>=1.28.0

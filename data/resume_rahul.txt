@@ -1,0 +1,44 @@
+Name: Rahul Verma
+Email: rahul.verma@email.com
+Phone: +91-9876543211
+
+EDUCATION:
+B.Tech in Information Technology (IT)
+Delhi Technological University
+CGPA: 7.8/10
+
+SKILLS:
+- Python: Proficient, 2+ years experience
+- Java: Proficient, 3+ years experience
+- Docker: Hands-on with containerization and Docker Compose
+- CI/CD: Built pipelines using GitHub Actions and Jenkins
+- REST APIs: Designed and deployed multiple RESTful services
+- PostgreSQL, MongoDB
+- Git, Linux
+- Communication: Average verbal skills. Comfortable with technical documentation.
+
+PROJECTS:
+1. REST API Gateway Service (2025)
+   - Built an API gateway for microservices architecture
+   - Implemented rate limiting, authentication, and request routing
+   - Deployed using Docker with CI/CD pipeline via GitHub Actions
+   - Technologies: Python, FastAPI, Docker, GitHub Actions
+
+2. Inventory Management System (2024)
+   - Developed full-stack inventory management web application
+   - REST API backend with Java Spring Boot
+   - Frontend with React
+   - Technologies: Java, Spring Boot, React, PostgreSQL, Docker
+
+3. Weather Data Pipeline (2023)
+   - Built ETL pipeline to fetch, process, and store weather data
+   - Scheduled daily runs with cron jobs
+   - Technologies: Python, PostgreSQL, cron
+
+CERTIFICATIONS:
+- Docker Certified Associate
+- AWS Solutions Architect Associate
+
+ACHIEVEMENTS:
+- Contributed to 2 open-source projects
+- Organized tech workshop on Docker & containerization

@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets
+.env
+
+# Runtime-generated artifacts
+logs/*.json
+
+# Editor/OS
+.DS_Store

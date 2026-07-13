@@ -1,0 +1,43 @@
+Name: Priya Sharma
+Email: priya.sharma@email.com
+Phone: +91-9876543210
+
+EDUCATION:
+B.Tech in Computer Science and Engineering (CSE)
+Indian Institute of Technology
+CGPA: 8.5/10
+
+SKILLS:
+- Python: Advanced proficiency, 3+ years of hands-on coding
+- LangChain: Built production-grade RAG applications
+- ChromaDB: Extensive experience as vector database
+- RAG Architecture: Deep understanding of retrieval-augmented generation pipelines
+- FastAPI, Flask
+- Git, Linux
+- Communication: Excellent verbal and written skills. Presented at 2 national conferences.
+
+PROJECTS:
+1. Customer Support RAG Chatbot (2025)
+   - Built an end-to-end RAG chatbot using LangChain + ChromaDB
+   - Implemented semantic search with chunking and embedding strategies
+   - Integrated with Slack API for real-time query resolution
+   - Technologies: Python, LangChain, ChromaDB, OpenAI Embeddings
+
+2. Document QA System (2024)
+   - Developed a question-answering system over PDF documents
+   - Used ChromaDB for vector storage and retrieval
+   - Achieved 92% accuracy on test dataset
+   - Technologies: Python, LangChain, ChromaDB, Streamlit
+
+3. E-commerce Recommendation Engine (2024)
+   - Built collaborative filtering and content-based recommendation system
+   - Deployed as REST API with FastAPI
+   - Technologies: Python, scikit-learn, FastAPI, PostgreSQL
+
+CERTIFICATIONS:
+- Deep Learning Specialization - Coursera
+- AWS Cloud Practitioner
+
+ACHIEVEMENTS:
+- Winner, Hackathon 2024 - Best AI Solution
+- Published 1 technical blog post on Medium about RAG systems

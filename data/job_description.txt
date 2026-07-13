@@ -1,0 +1,17 @@
+Junior AI Engineer - TechVest Global
+
+We are looking for a Junior AI Engineer to join our team at TechVest Global. 
+
+REQUIRED QUALIFICATIONS:
+- Python programming proficiency
+- LangChain framework experience
+- RAG (Retrieval-Augmented Generation) experience
+- Familiarity with vector databases (e.g., ChromaDB, FAISS)
+- Good communication skills
+
+NICE-TO-HAVE:
+- LangGraph experience
+- Docker experience
+- CI/CD experience
+
+The ideal candidate is a strong problem solver who can work collaboratively in a team environment and communicate technical concepts clearly to non-technical stakeholders.
